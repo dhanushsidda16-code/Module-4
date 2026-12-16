@@ -1,19 +1,23 @@
-# Classes and Objects in Python: Calculate the Area of a Circle
+# Tuple in Python: Check Element Existence
 
 ## 🎯 Aim
-To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
+To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
 
 ## 🧠 Algorithm
-1. **Get user input**: Take the radius of the circle as input from the user.
-2. **Define the class**: Create a class named `cse`.
-3. **Define the method**: Inside the class, define the method `mech` to calculate the area of the circle using the formula:  
-   Area = pi *r^2 
-4. **Execute the program**: Create an object of the class and call the method with the radius value.
+1. Define a tuple `x` with some letters and numbers.
+2. Use the `in` operator to check if the string `'n'` exists within the tuple.
+3. Use the `in` operator to check if the integer `8` exists within the tuple.
+4. Print the results.
 
 ## 🧾 Program
+```
+x = ('a', 'n', 'k', 5, 8, 10)
 
-Add code here
-
+print('n' in x)
+print(8 in x)
+```
 ## Output
+<img width="558" height="304" alt="568224650-a21df7b5-9cf4-4522-a3f0-1d4a677e4376" src="https://github.com/user-attachments/assets/2a5453c4-d02c-438a-9481-3fbca9229422" />
 
 ## Result
+The Python program to check whether the elements 'n' and 8 exist in the tuple was executed successfully and the output was verified.
